@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid69532",
+  "B": "/home/dev/feedback/uid69532",
+  "sha": "32eba63b67ef767d4a6f02d46489864847c91831",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "zitadel",
+    "repo": "zitadel",
+    "sha": "32eba63b67ef767d4a6f02d46489864847c91831"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "zitadel",
+    "cloneUrl": "https://github.com/RobertaWilde/zitadel.git"
+  },
+  "at": "2026-12-05T16:00:47.299Z"
+}
